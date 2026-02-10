@@ -1,0 +1,42 @@
+================================================================================
+                        SUBGRUP 22.1 - ENTREGA 3
+                    Sistema de Gestio d'Enquestes amb Clustering
+================================================================================
+
+TERCERA ENTREGA - Projecte PROP Q1 2024-2025
+
+CONTINGUT DEL DIRECTORI ARREL:
+------------------------------
+
+descripcioEquip.txt
+    Fitxer amb la descripcio de l'equip: noms dels membres en ordre alfabetic
+    i adreces de correu electronic.
+
+index.txt
+    Aquest fitxer. Descripcio del contingut del lliurament.
+
+DOCS/
+    Directori amb tota la documentacio del projecte:
+    - Manual d'usuari
+    - Relacio de classes per membre
+    - Document de proves
+    - Javadoc
+
+FONTS/
+    Directori amb el codi font del projecte:
+    - Classes Java organitzades per packages
+    - Fitxer pom.xml per compilacio amb Maven
+    - Script de compilacio
+
+EXE/
+    Directori amb els executables i jocs d'assaig:
+    - JARs executables
+    - Fitxers CSV de prova
+
+================================================================================
+INSTRUCCIONS RAPIDES:
+------------------------------
+1. Compilar: cd FONTS && mvn clean compile
+2. Executar: java -jar EXE/gui-aplicacio.jar
+3. Tests: cd FONTS && mvn test
+================================================================================
